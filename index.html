@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Man Jaa Na 😭💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+    color: white;
+    text-align: center;
+}
+
+
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 80px 20px;
+    animation: fade 0.7s ease;
+}
+
+
+.active { display: block; }
+
+
+h1 { font-size: 3.8rem; }
+p  { font-size: 1.6rem; max-width: 900px; margin: 20px auto; }
+
+
+img {
+    width: 300px;
+    margin: 25px 0;
+}
+
+
+button {
+    padding: 18px 42px;
+    font-size: 1.4rem;
+    border-radius: 40px;
+    border: none;
+    margin: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.btn-love {
+    background: white;
+    color: #ff2e63;
+    font-weight: bold;
+}
+
+
+.btn-dark {
+    background: #ff2e63;
+    color: white;
+}
+
+
+button:hover { transform: scale(1.1); }
+
+
+#noBtn { position: relative; }
+
+
+@keyframes fade {
+    from {opacity: 0; transform: translateY(40px);}
+    to   {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+<h1>Hey Miss Nakhrali 💁‍♀️</h1>
+<img src="https://media.giphy.com/media/xUPGcguWZHRC2HyBRS/giphy.gif">
+<p>
+Aaj proposal simple nahi hai 😌  
+Aaj **patience test + drama + pyaar** sab milega
+</p>
+<button class="btn-love" onclick="go(2)">Acha chalo 😏</button>
+</div>
+
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+<h1>Rules Clear Kar Le 😌</h1>
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+<p>👀 Late reply = mood kharab</p>
+<p>💅 Shopping = never ending</p>
+<p>😒 Gussa = bina reason</p>
+<p>Par cute bhi toh ho 🥹</p>
+<button class="btn-love" onclick="go(3)">Haan haan 😒</button>
+</div>
+
+
+<!-- PAGE 3 -->
+<div class="page" id="p3">
+<h1>Nakhre Round 🔥</h1>
+<img src="https://media.giphy.com/media/26FLdmIp6wJr91JAI/giphy.gif">
+
+
+<p>📱 2 min late reply?</p>
+<button class="btn-love" onclick="alert('Good boy 😌')">Wait karunga</button>
+<button class="btn-love" onclick="alert('Perfect 😍')">Sorry bolunga</button>
+
+
+<p>🛍️ Mall mein 5 ghante?</p>
+<button class="btn-love" onclick="alert('Approved 😭')">Smile ke saath</button>
+
+
+<p>😤 Bina reason gussa?</p>
+<button class="btn-love" onclick="go(4)">Manane aaunga 🥹</button>
+</div>
+
+
+<!-- PAGE 4 -->
+<div class="page" id="p4">
+<h1>Bas Kar Na 😭</h1>
+<img src="https://media.giphy.com/media/OPU6wzx8JrHna/giphy.gif">
+<p>
+Itna bhaav kha rahi hai jaise  
+last ladka main hi hoon 😩  
+<br><br>
+<strong>Maan jaa na, kitna bhaav khayegi 💔</strong>
+</p>
+<button class="btn-love" onclick="go(5)">Thoda sa 😌</button>
+</div>
+
+
+<!-- PAGE 5 -->
+<div class="page" id="p5">
+<h1>Last Question ❤️</h1>
+<img src="https://media.giphy.com/media/xTiTnMhJTwNHChdTZS/giphy.gif">
+<p>Will you be my Valentine?</p>
+<button class="btn-love" onclick="go(7)">YES 💖</button>
+<button class="btn-dark" id="noBtn" onmouseover="bhaag()">NO 😒</button>
+</div>
+
+
+<!-- PAGE 6 -->
+<div class="page" id="p6">
+<h1>😭 Heartbreak Mode</h1>
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+<p>Okay okay… last try 😔</p>
+<button class="btn-love" onclick="go(7)">Man gayi 😌</button>
+</div>
+
+
+<!-- PAGE 7 -->
+<div class="page" id="p7">
+<h1>💘 Finallyyy 💘</h1>
+<img src="https://media.giphy.com/media/l4FGpP4lxGGgK5CBW/giphy.gif">
+<p>
+Nakhre bhi tumhare 💁‍♀️  
+Attitude bhi tumhara 😏  
+Aur dil… permanently tumhara 💖
+</p>
+<h2>Happy Valentine’s Day 🌹</h2>
+</div>
+
+
+<script>
+function go(n){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById('p'+n).classList.add('active');
+}
+
+
+function bhaag(){
+ let b=document.getElementById('noBtn');
+ let x=Math.random()*400-200;
+ let y=Math.random()*300-150;
+ b.style.transform=`translate(${x}px,${y}px)`;
+}
+</script>
+
+
+</body>
+</html>
+
+
+
